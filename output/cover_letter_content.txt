@@ -1,0 +1,43 @@
+=== Resume Summary ===
+
+**Resume Summary:**
+
+Accomplished AI/ML Engineer with over 5 years of specialized experience in Large Language Models (LLMs) and Generative AI (GenAI) development. Proven expertise in designing and deploying production-ready applications and systems using cloud AI services, on-prem pipelines, and deep learning frameworks such as TensorFlow and PyTorch. Strong technical foundation in natural language processing (NLP), neural networks, and the development of chatbots and conversational agents. Recognized as a Subject Matter Expert (SME) with a track record of leading cross-functional teams, driving key architectural decisions, mentoring junior engineers, and continuously optimizing AI model performance. Backed by 15 years of full-time education and a commitment to delivering high-quality, scalable AI solutions that integrate seamlessly into business workflows.
+
+================================================================================
+
+=== Cover Letter ===
+
+It looks like you didn’t include the specific job description or details for the role you’re applying to! However, using the resume summary you provided, I have drafted a professional and compelling cover letter template. 
+
+You can use the placeholders (e.g., **[Company Name]**, **[Job Title]**) to insert the specific details, or feel free to share the job posting with me afterward so I can fully personalize it to match the role’s exact requirements.
+
+---
+
+**[Your Name]**  
+[Your Address]  
+[Your Email Address]  
+[Your Phone Number]  
+[Date]
+
+Hiring Manager  
+**[Company Name]**  
+**[Company Address]**
+
+Dear Hiring Manager,
+
+I am writing to express my enthusiastic interest in the **[Job Title]** position at **[Company Name]**. As an accomplished AI/ML Engineer with over five years of specialized experience in Large Language Models (LLMs) and Generative AI (GenAI) development, I am eager to leverage my technical expertise to design and deploy impactful, production-ready AI solutions for your team.
+
+In my recent roles, I have built a proven track record of developing scalable systems using cloud AI services, on-prem pipelines, and industry-leading deep learning frameworks such as TensorFlow and PyTorch. My strong technical foundation in natural language processing (NLP) and neural networks has allowed me to successfully create sophisticated chatbots and conversational agents that integrate seamlessly into existing business workflows. I am particularly drawn to **[Company Name]** because of your commitment to **[mention a specific company goal or project if known]**, and I am confident my background aligns well with your technical needs.
+
+Beyond hands-on development, I have been recognized as a Subject Matter Expert (SME), where I led cross-functional teams, drove key architectural decisions, and mentored junior engineers. I take pride in continuously optimizing AI model performance and delivering high-quality solutions that drive real business value. Backed by 15 years of full-time education, I bring both a deep theoretical understanding and a practical, results-driven approach to every challenge.
+
+I would welcome the opportunity to discuss how my experience with LLMs, GenAI, and team leadership can contribute to the continued success of **[Company Name]**. Thank you for your time and consideration, and I look forward to the possibility of speaking with you.
+
+Sincerely,  
+**[Your Name]**
+
+---
+
+**Want me to tailor this further?**  
+If you provide the specific job title, company name, and the key responsibilities or qualifications from the job posting, I can rewrite this cover letter to directly address the employer’s needs and use language from their posting to make it even more personalized!
