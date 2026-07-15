@@ -14,7 +14,6 @@ An AI-powered workflow built with **LangGraph** and **LangChain** that reads a j
 - [Usage](#usage)
 - [Configuration](#configuration)
 - [Output](#output)
-- [Legacy Script](#legacy-script)
 - [Customization](#customization)
 - [Troubleshooting](#troubleshooting)
 - [Tech Stack](#tech-stack)
@@ -41,7 +40,6 @@ Both steps are connected in a directed graph: `START → generate_resume_summary
 .
 ├── app.py                          # Entry point — reads input, runs the graph, writes output
 ├── requirements.txt                # Python dependencies
-├── workflow.py                     # Legacy monolithic version (duplicate, older API)
 ├── README.md                       # This file
 │
 ├── config/
@@ -239,19 +237,6 @@ The output file `output/cover_letter_content.txt` contains two sections:
 
 ---
 
-## Legacy Script
-
-The root-level `workflow.py` is an older, monolithic version of the same workflow. It:
-
-- Contains all logic in a single file (no modular structure)
-- Uses an older LangGraph API (`set_entry_point` / `set_finish_point`)
-- Has a **hardcoded** job description instead of reading from a file
-- Is kept for reference but **not** the recommended entry point
-
-Use `app.py` instead.
-
----
-
 ## Customization
 
 ### Modifying Prompts
@@ -309,3 +294,7 @@ To extend the workflow (e.g., add a "skill extraction" step):
 | [ChatGroq](https://python.langchain.com/docs/integrations/chat/groq/) | LangChain wrapper for Groq |
 
 ---
+
+## License
+
+This project is for educational purposes on Agentic AI.
