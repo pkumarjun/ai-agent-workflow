@@ -1,2 +1,3 @@
 .env
-myenv/.DS_Store
+myenv/
+.DS_Store
